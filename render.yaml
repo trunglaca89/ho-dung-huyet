@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: ho-dung-huyet
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: ./public
+    headers:
+      - path: /*
+        name: Permissions-Policy
+        value: camera=(self)
+      - path: /*
+        name: Cache-Control
+        value: no-cache
