@@ -2,7 +2,7 @@ services:
   - type: web
     name: ho-dung-huyet
     runtime: static
-    buildCommand: ""
+    buildCommand: echo "Trang tinh, khong can build"
     staticPublishPath: ./public
     headers:
       - path: /*
